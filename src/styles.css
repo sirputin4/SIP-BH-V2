@@ -12,3 +12,37 @@
 .muted{font-size:11px;color:#8795a4;margin:5px 16px 14px}
 .rowactions button:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:560px){.account-tabs{width:100%;grid-template-columns:1fr 1fr}.account-tabs button{font-size:10px;padding:8px 4px}}
+
+/* Dashboard accreditation summary and improved readability */
+.accreditation-summary{padding:22px;margin:0 0 18px}
+.summary-heading h3{font:700 18px Manrope;margin:0;color:#23394f}
+.summary-heading p{font-size:14px;color:#718095;margin:6px 0 18px;line-height:1.5}
+.grade-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.grade-card{border:1px solid #e4eaf0;border-radius:11px;padding:16px;display:flex;flex-direction:column;gap:5px}
+.grade-card span{font-size:14px;font-weight:700;color:#40566b}
+.grade-card b{font:800 30px Manrope;color:#1b3045}
+.grade-card small{font-size:13px;color:#77879a}
+.grade-a{background:#f0f8f3;border-color:#d7eadc}.grade-b{background:#eff5fb;border-color:#d9e6f3}.grade-c{background:#fff7eb;border-color:#f2e4c9}
+.expiry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.expiry-grid>div{background:#f8fafc;border:1px solid #e8edf3;border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:5px}
+.expiry-grid span{font-size:13px;color:#526477;font-weight:600}
+.expiry-grid b{font:800 24px Manrope;color:#273e54}
+.expiry-grid small{font-size:12px;color:#8795a4}
+.summary-note{font-size:12px;color:#7b8999;margin:14px 0 0;line-height:1.5}
+/* Improve readability, especially for PBH data list and older users */
+.content .heading h1{font-size:28px}
+.content .heading p{font-size:15px}
+.content table th{font-size:13px;padding:15px 16px;letter-spacing:.2px}
+.content table td{font-size:14px;padding:16px;color:#43566a}
+.content table td b{font-size:14px}
+.content .tablefoot{font-size:13px;padding:14px 16px}
+.content .link{font-size:14px}
+.content .btn{font-size:14px;padding:11px 15px}
+.content .formgrid label,.content .stack label{font-size:14px}
+.content .formgrid input,.content .formgrid select,.content .formgrid textarea,.content .stack input,.content .stack select{font-size:15px;padding:11px}
+.content .kpi small{font-size:13px}
+.content .kpi>span{font-size:12px}
+.content .panel h3{font-size:17px}
+.content .panel>p{font-size:13px}
+.content .pill{font-size:12px}
+@media(max-width:700px){.grade-grid{gap:8px}.grade-card{padding:12px}.grade-card b{font-size:25px}.expiry-grid{grid-template-columns:1fr}.content table th{font-size:12px}.content table td{font-size:13px;padding:13px}.content .heading h1{font-size:25px}}
