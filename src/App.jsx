@@ -17,6 +17,7 @@ const err=e=>e?.message||'Terjadi kesalahan. Periksa koneksi dan izin database.'
 const today=()=>new Date().toISOString().slice(0,10);
 const csvDownload=(name,rows)=>{if(!rows.length)return;const keys=Object.keys(rows[0]);const csv=[keys.join(';'),...rows.map(r=>keys.map(k=>'"'+String(r[k]??'').replaceAll('"','""')+'"').join(';'))].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download=name;a.click();URL.revokeObjectURL(a.href)};
 function Pill({value}){const v=value||'submitted';return <span className={'pill '+v}>{statusLabel[v]||v}</span>}
+function Empty({text}){return <div className="empty"><FileText size={25}/><span>{text}</span></div>}
 function Heading({eyebrow,title,desc,action}){return <div className="heading"><div><small>{eyebrow}</small><h1>{title}</h1><p>{desc}</p></div>{action}</div>}
 function Modal({title,close,children,wide=false}){return <div className="backdrop" onMouseDown={e=>e.target===e.currentTarget&&close()}><div className={'modal '+(wide?'wide-modal':'')}><div className="modalhead"><h2>{title}</h2><button onClick={close} aria-label="Tutup"><X/></button></div>{children}</div></div>}
 function App(){
